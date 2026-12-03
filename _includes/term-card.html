@@ -1,0 +1,8 @@
+<article class="term-card">
+    <div class="term-card-header">
+        <span class="letter-tile" aria-hidden="true">{{ include.term.collection | upcase }}</span>
+        <h3 class="term-title">{{ include.term.term }}</h3>
+        <a class="more-info" href="{{ include.term.url | relative_url }}">More Info <span aria-hidden="true">→</span><span class="visually-hidden"> about {{ include.term.term | escape }}</span></a>
+    </div>
+    <p>{{ include.term.definition }}</p>
+</article>

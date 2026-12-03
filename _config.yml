@@ -1,9 +1,8 @@
 title: The Email Marketing Glossary
-email: jason@thebetter.email
 description: >- # this means to ignore newlines until "baseurl:"
   The email marketing glossary you always wanted. Look up those pesky, confusing acronyms and make your life easier with this handy guide. 
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://emailmarketinglossary.com" # the base hostname & protocol for your site, e.g. http://example.com
+url: "" # Set to the deployed origin, e.g. https://glossary.example.com
 
 # Build settings
 markdown: kramdown
@@ -13,6 +12,11 @@ gems:
 exclude:
   - Gemfile
   - Gemfile.lock
+  - README.md
+  - assets/logo.svg
+  - assets/logo.png
+  - assets/og-image.jpg
+  - favicon.png
 include:
   - _redirects
 plugins: [jekyll-paginate]

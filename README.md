@@ -36,3 +36,18 @@ When in doubt, look at existing entries to see how to format new entries.
 As the owner of this repo, I (Jason) will review all pull requests and reserve the right to update, approve, and reject changes at my discretion. 
 
 Feel free to fork this repo. It's released under the [MIT License](LICENSE).
+
+## Deploy your copy
+
+Set `url` in `_config.yml` to your hosting origin and `baseurl` to the site path if it is hosted in a subdirectory (for example, `/email-marketing-glossary`). Use an empty `baseurl` when deploying at the domain root.
+
+From the repository root, install the locked gems and build into a fresh output directory outside the checkout:
+
+```sh
+BUNDLE_FROZEN=true bundle install
+BUNDLE_FROZEN=true bundle exec ruby -e 'require "jekyll"; Jekyll::Cache.disable_disk_cache!; load Gem.bin_path("jekyll", "jekyll")' -- build --destination ../glossary-public
+```
+
+Publish the contents of `../glossary-public` to your static host. The checked-in `_site` directory contains an earlier build. The build command disables Jekyll's disk cache so it can build without touching the checked-in `.jekyll-cache`.
+
+The lockfile uses gems compatible with Ruby 3.1.7. Preserve the included MIT license and its copyright notice when publishing.
