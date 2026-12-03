@@ -12,4 +12,3 @@ Typically consists of using fluid images, fluid containers, and media queries to
 - [Can email be responsive?](https://alistapart.com/article/can-email-be-responsive/), A List Apart
 - [Understanding Responsive and Hybrid Email Design](https://www.litmus.com/blog/understanding-responsive-and-hybrid-email-design/), Litmus
 - [Guide to Creating Responsive Emails](https://www.mailjet.com/blog/news/responsive-emails-guide/), Mailjet
-- [The Better Email On Design](https://thebetter.email/guides/on-design), The Better Email 

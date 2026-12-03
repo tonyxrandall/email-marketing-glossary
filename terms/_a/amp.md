@@ -9,4 +9,3 @@ definition:
 ## Additional Resources
 
 - [AMP Email Homepage](https://amp.dev/about/email/), AMP.dev
-- [On AMP for Email](https://rodriguezcommaj.com/blog/on-amp-for-email), Jason Rodriguez
