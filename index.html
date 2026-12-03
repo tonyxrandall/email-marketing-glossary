@@ -1,8 +1,9 @@
 ---
 layout: default
+glossary_index: true
 ---
 
-<nav>
+<nav class="alphabet" aria-label="Browse glossary by letter">
     <a href="#a">A</a>
     <a href="#b">B</a>
     <a href="#c">C</a>
@@ -31,19 +32,23 @@ layout: default
     <a href="#z">Z</a>
 </nav>
 
-<section>
-    <h1 class="section-title" id="a">A<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="a">
+    <div class="section-header">
+        <h2 class="section-title" id="a">A</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.a %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="b">B<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="b">
+    <div class="section-header">
+        <h2 class="section-title" id="b">B</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.b %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
@@ -52,91 +57,113 @@ layout: default
     <a href="https://thebetter.email" class="button">Start Learning Today &rarr;</a>
 </aside>
 
-<section>
-    <h1 class="section-title" id="c">C<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="c">
+    <div class="section-header">
+        <h2 class="section-title" id="c">C</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.c %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="d">D<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="d">
+    <div class="section-header">
+        <h2 class="section-title" id="d">D</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.d %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="e">E<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="e">
+    <div class="section-header">
+        <h2 class="section-title" id="e">E</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.e %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="f">F<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="f">
+    <div class="section-header">
+        <h2 class="section-title" id="f">F</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.f %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="g">G<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="g">
+    <div class="section-header">
+        <h2 class="section-title" id="g">G</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.g %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="h">H<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="h">
+    <div class="section-header">
+        <h2 class="section-title" id="h">H</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.h %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="i">I<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="i">
+    <div class="section-header">
+        <h2 class="section-title" id="i">I</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.i %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="j">J<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="j">
+    <div class="section-header">
+        <h2 class="section-title" id="j">J</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.j %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="k">K<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="k">
+    <div class="section-header">
+        <h2 class="section-title" id="k">K</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.k %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="l">L<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="l">
+    <div class="section-header">
+        <h2 class="section-title" id="l">L</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.l %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="m">M<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="m">
+    <div class="section-header">
+        <h2 class="section-title" id="m">M</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.m %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
@@ -145,91 +172,113 @@ layout: default
     <a href="https://thebetter.email" class="button">Find Out How &rarr;</a>
 </aside>
 
-<section>
-    <h1 class="section-title" id="n">N<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="n">
+    <div class="section-header">
+        <h2 class="section-title" id="n">N</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.n %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="o">O<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="o">
+    <div class="section-header">
+        <h2 class="section-title" id="o">O</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.o %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="p">P<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="p">
+    <div class="section-header">
+        <h2 class="section-title" id="p">P</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.p %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="q">Q<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="q">
+    <div class="section-header">
+        <h2 class="section-title" id="q">Q</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.q %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="r">R<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="r">
+    <div class="section-header">
+        <h2 class="section-title" id="r">R</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.r %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="s">S<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="s">
+    <div class="section-header">
+        <h2 class="section-title" id="s">S</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.s %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="t">T<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="t">
+    <div class="section-header">
+        <h2 class="section-title" id="t">T</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.t %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="u">U<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="u">
+    <div class="section-header">
+        <h2 class="section-title" id="u">U</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.u %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="v">V<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="v">
+    <div class="section-header">
+        <h2 class="section-title" id="v">V</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.v %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="w">W<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="w">
+    <div class="section-header">
+        <h2 class="section-title" id="w">W</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.w %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="x">X<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="x">
+    <div class="section-header">
+        <h2 class="section-title" id="x">X</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.x %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
@@ -238,18 +287,22 @@ layout: default
     <a href="https://thebetter.email" class="button">You've Convinced Me &rarr;</a>
 </aside>
 
-<section>
-    <h1 class="section-title" id="y">Y<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="y">
+    <div class="section-header">
+        <h2 class="section-title" id="y">Y</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.y %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
 
-<section>
-    <h1 class="section-title" id="z">Z<a href="#top">Back to Top</a></h1>
+<section class="letter-group" aria-labelledby="z">
+    <div class="section-header">
+        <h2 class="section-title" id="z">Z</h2>
+        <a href="#top">Back to Top</a>
+    </div>
     {% for term in site.z %}
-    <h2 class="term-title">{{ term.term }}</h2><a href="{{ term.url }}" class="more-info">More Info &rarr;</a>
-    <p>{{ term.definition }}</p>
+    {% include term-card.html term=term %}
     {% endfor %}
 </section>
