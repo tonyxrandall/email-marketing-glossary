@@ -13,10 +13,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
-  - assets/logo.svg
-  - assets/logo.png
-  - assets/og-image.jpg
-  - favicon.png
 include:
   - _redirects
 plugins: [jekyll-paginate]

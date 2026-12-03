@@ -52,11 +52,6 @@ glossary_index: true
     {% endfor %}
 </section>
 
-<aside>
-    <p>Want to learn more about email marketing, design, and development? <strong>Level up your skills with expert guides from The Better Email</strong>.</p> 
-    <a href="https://thebetter.email" class="button">Start Learning Today &rarr;</a>
-</aside>
-
 <section class="letter-group" aria-labelledby="c">
     <div class="section-header">
         <h2 class="section-title" id="c">C</h2>
@@ -134,6 +129,8 @@ glossary_index: true
     </div>
     {% for term in site.j %}
     {% include term-card.html term=term %}
+    {% else %}
+    <p>No terms yet.</p>
     {% endfor %}
 </section>
 
@@ -166,11 +163,6 @@ glossary_index: true
     {% include term-card.html term=term %}
     {% endfor %}
 </section>
-
-<aside>
-    <p>Struggling to grow your skills and career in email marketing? <strong>The Better Email can help with that</strong>.</p> 
-    <a href="https://thebetter.email" class="button">Find Out How &rarr;</a>
-</aside>
 
 <section class="letter-group" aria-labelledby="n">
     <div class="section-header">
@@ -281,11 +273,6 @@ glossary_index: true
     {% include term-card.html term=term %}
     {% endfor %}
 </section>
-
-<aside>
-    <p>OK, last ad, I promise... <strong>Grow your email marketing skills with The Better Email</strong>.</p> 
-    <a href="https://thebetter.email" class="button">You've Convinced Me &rarr;</a>
-</aside>
 
 <section class="letter-group" aria-labelledby="y">
     <div class="section-header">

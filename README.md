@@ -1,10 +1,6 @@
 # Email Marketing Glossary
 
-![Email Marketing Glossary Logo](/assets/og-image.jpg)
-
 The email marketing glossary you always wanted. 
-
-Brought to you by [Jason Rodriguez](https://rodriguezcommaj.com) and [The Better Email](https://thebetter.email). 
 
 ## Environment
 
@@ -33,8 +29,6 @@ When writing entries, please include:
 
 When in doubt, look at existing entries to see how to format new entries. 
 
-As the owner of this repo, I (Jason) will review all pull requests and reserve the right to update, approve, and reject changes at my discretion. 
-
 Feel free to fork this repo. It's released under the [MIT License](LICENSE).
 
 ## Deploy your copy
@@ -45,9 +39,9 @@ From the repository root, install the locked gems and build into a fresh output 
 
 ```sh
 BUNDLE_FROZEN=true bundle install
-BUNDLE_FROZEN=true bundle exec ruby -e 'require "jekyll"; Jekyll::Cache.disable_disk_cache!; load Gem.bin_path("jekyll", "jekyll")' -- build --destination ../glossary-public
+BUNDLE_FROZEN=true bundle exec jekyll build --destination ../glossary-public
 ```
 
-Publish the contents of `../glossary-public` to your static host. The checked-in `_site` directory contains an earlier build. The build command disables Jekyll's disk cache so it can build without touching the checked-in `.jekyll-cache`.
+Publish the contents of `../glossary-public` to your static host.
 
 The lockfile uses gems compatible with Ruby 3.1.7. Preserve the included MIT license and its copyright notice when publishing.
